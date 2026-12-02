@@ -1,0 +1,13 @@
+{
+  "name": "taskcro-task-management-system",
+  "version": "1.0.0",
+  "description": "A simple task management system built with JavaScript and Node.js.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
